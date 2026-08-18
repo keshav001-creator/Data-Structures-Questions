@@ -14,30 +14,29 @@
  * }
  */
 class Solution {
+    
+    int i = 0;
     public TreeNode bstFromPreorder(int[] preorder) {
 
-        return construct(preorder, 0, preorder.length-1);
+
+        return construct(preorder, Integer.MAX_VALUE);
         
     }
 
-    public TreeNode construct(int[] preorder, int start, int end){
+    public TreeNode construct(int[] preorder, int bound){
 
-        if(start > end){
+        if(i >= preorder.length || preorder[i] > bound){
             return null;
         }
 
-        TreeNode root = new TreeNode(preorder[start]);
+        TreeNode root = new TreeNode(preorder[i]);
+        i++;
 
-        int i = start+1;
-
-        while(i<=end && preorder[i] < preorder[start]){
-            i++; 
-        }
-
-        root.left=construct(preorder , start+1 , i-1);
-        root.right=construct(preorder , i , end);
+        root.left = construct(preorder , root.val);
+        root.right = construct(preorder ,  bound);
 
         return root;
+        
     }
 }
 
