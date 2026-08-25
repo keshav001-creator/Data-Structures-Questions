@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0101-symmetric-tree) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0101-symmetric-tree) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -41,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0101-symmetric-tree) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -76,5 +79,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0101-symmetric-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0783-minimum-distance-between-bst-nodes) |
 <!---LeetCode Topics End-->
