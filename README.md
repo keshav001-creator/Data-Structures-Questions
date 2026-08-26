@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0053-maximum-subarray) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Stack
 |  |
@@ -92,4 +93,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0572-subtree-of-another-tree](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0572-subtree-of-another-tree) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0053-maximum-subarray) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
