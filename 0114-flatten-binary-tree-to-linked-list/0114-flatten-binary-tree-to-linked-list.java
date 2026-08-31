@@ -15,22 +15,25 @@
  */
 class Solution {
 
-    TreeNode nextRight = null;
-    public void flatten(TreeNode root) {
+    TreeNode nextright = null;
+
+    public TreeNode flatten(TreeNode root){
 
         if(root == null){
-            return;
+            return null;
         }
-        
+
         flatten(root.right);
+
         flatten(root.left);
 
-        root.left = null;
-        root.right = nextRight;
-        nextRight = root ;
 
+        root.left = null;
+        root.right = nextright;
+        nextright = root;
+        
+
+        return root;
 
     }
-
-
-}
+    }
