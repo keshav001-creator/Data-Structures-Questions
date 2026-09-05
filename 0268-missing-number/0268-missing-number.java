@@ -1,24 +1,19 @@
 class Solution {
     public int missingNumber(int[] nums) {
 
-        int flag = 0;
-        
-        for(int i = 0 ; i<=nums.length ; i++){
+         int[] arr = new int[nums.length+1];
 
-            flag=0;
+         for(int num : nums){
+            arr[num] = 1;
+         }
 
-            for(int j = 0; j<nums.length ; j++){
 
-                if(nums[j] == i){
-                    flag = 1;
-                }
-            }
-
-            if(flag == 0){
+         for(int i = 0 ; i<=arr.length ; i++){
+            if(arr[i] == 0){
                 return i;
             }
-        }
+         }
 
-        return -1;
+         return -1;
     }
 }
