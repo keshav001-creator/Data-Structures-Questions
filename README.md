@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0876-middle-of-the-linked-list](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0876-middle-of-the-linked-list) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -150,4 +151,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0268-missing-number) |
+## Two Pointers
+|  |
+| ------- |
+| [0876-middle-of-the-linked-list](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
