@@ -14,17 +14,13 @@
  * }
  */
 class Solution {
+
+    int ans =0;
     public int diameterOfBinaryTree(TreeNode root) {
         
-        if(root == null){
-            return 0;
-        }
+       height(root);
 
-        int leftDiam = diameterOfBinaryTree(root.left);
-        int rightDiam = diameterOfBinaryTree(root.right);
-        int currDiam = height(root.left)+height(root.right);
-
-        return Math.max(Math.max(leftDiam,rightDiam), currDiam);
+       return ans;
     }
 
     public int height(TreeNode root){
@@ -35,6 +31,8 @@ class Solution {
 
         int left = height(root.left);
         int right = height(root.right);
+
+        ans = Math.max(left+right , ans);
 
         return Math.max(left,right)+1;
     }
