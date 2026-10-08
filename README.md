@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0876-middle-of-the-linked-list](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0876-middle-of-the-linked-list) |
