@@ -1,28 +1,29 @@
 class Solution {
     public boolean isPalindrome(int x) {
-
-       if(x < 0){
-        return false;
-       } 
-
-       int check = x;
-
-       int rev = 0;
-
-       while(x != 0){
         
-        int digit = x % 10 ;
+        if(x < 0){
+            return false;
+        }
 
-        rev = rev * 10 + digit;
+        int n = x;
 
-        x = x / 10;
-       }
+        int rev = 0;
+
+        while(n > 0){
+
+            int digit = n % 10;
+
+            rev = 10 * rev + digit;
+
+            n = n / 10;
+        }
 
 
-       if(check == rev){
-        return true;
-       }
+        if (rev == x){
+            return true;
+        }else{
+            return false;
+        }
 
-       return false;
     }
 }
