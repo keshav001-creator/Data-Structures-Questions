@@ -11,25 +11,23 @@
 class Solution {
     public ListNode reverseList(ListNode head) {
 
-        if(head == null){
-            return null;
-        }
-
+        ListNode next = null;
         ListNode prev = null;
-        ListNode curr = head; 
+       
 
-        while(curr != null){
+        while(head != null){
+            
+            next = head.next;
 
-            ListNode next = curr.next;
+            head.next = prev;
+            
+            prev = head;
 
-            curr.next = prev;
-
-            prev = curr;
-
-            curr = next;
+            head = next;
         }
-        
+
 
         return prev;
+
     }
 }
