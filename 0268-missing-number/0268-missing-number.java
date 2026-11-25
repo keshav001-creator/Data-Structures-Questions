@@ -1,23 +1,18 @@
 class Solution {
     public int missingNumber(int[] nums) {
+
+        int n = nums.length;
         
-        int ans = 0;
-        for(int i = 0 ; i <= nums.length; i++){
+        int sum = n*(n+1)/2;
+        int tsum=0;
 
-        int flag = 0;
-            for(int j = 0 ; j<nums.length ; j++){
+        for(int i = 0 ; i < nums.length ; i++){
 
-                if(i == nums[j]){
-                    flag = 1;
-                }
-            }
+            tsum += nums[i];
 
-            if(flag != 1){
-                ans = i;
-            }
         }
 
-        return ans;
+        return sum - tsum;
 
     }
 }
