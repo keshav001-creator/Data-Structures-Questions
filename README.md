@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0054-spiral-matrix) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0268-missing-number](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0268-missing-number) |
@@ -195,5 +196,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0054-spiral-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/2149-rearrange-array-elements-by-sign) |
+## Matrix
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
