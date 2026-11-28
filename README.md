@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0054-spiral-matrix) |
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0001-two-sum) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0268-missing-number](https://github.com/keshav001-creator/Data-Structures-Questions/tree/master/0268-missing-number) |
 ## Math
