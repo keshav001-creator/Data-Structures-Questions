@@ -1,40 +1,26 @@
 class Solution {
     public void sortColors(int[] nums) {
 
-        int countZeros = 0, countOnes=0, countTwo=0;
+        int l = 0, m = 0 , h = nums.length-1;
 
-        for(int i=0; i<nums.length ; i++){
+        while( m <= h){
 
-            if(nums[i] == 0){
-                countZeros ++;
-            }else if(nums[i] == 1){
-                countOnes++;
+            if(nums[m] == 0){
+                int temp = nums[m];
+                nums[m] = nums[l];
+                nums[l]=temp;
+
+                l++;
+                m++;
+            }else if(nums[m] == 1){
+                m++;
             }else{
-                countTwo++;
+                int temp = nums[m];
+                nums[m] = nums[h];
+                nums[h] = temp;
+                h--;
             }
-
         }
 
-
-        for(int i=0 ; i<nums.length; i++){
-
-            if(countZeros > 0){
-                nums[i] = 0;
-                countZeros--;
-                 
-            }else if(countOnes > 0){
-                nums[i] = 1;
-                countOnes--;
-
-            }else{
-                nums[i] = 2;
-                countTwo--;
-            }
-
-        }
-
-
-
-        
     }
 }
