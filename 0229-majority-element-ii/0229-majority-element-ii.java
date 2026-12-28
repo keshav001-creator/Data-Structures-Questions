@@ -1,26 +1,41 @@
 class Solution {
     public List<Integer> majorityElement(int[] nums) {
-        
+
         ArrayList<Integer> res = new ArrayList<>();
+        boolean[] arr = new boolean[nums.length];
 
-        HashMap<Integer, Integer> map = new HashMap<>();
+        int freq = nums.length / 3;
+        int count = 0;
+        
+       for(int i = 0 ; i< nums.length ; i++){
 
-        int freq = nums.length/3;
+        count = 0;
 
-        for(int i = 0 ; i < nums.length ; i++){
-
-            map.put(nums[i], map.getOrDefault(nums[i],0)+1);
-
-
+        if(arr[i]){
+            continue;
         }
 
-        for(Map.Entry<Integer, Integer> entry : map.entrySet()){
+        for(int j = 0 ; j<nums.length; j++){
 
-            if(entry.getValue() > freq){
-                res.add(entry.getKey());
+            if(nums[j] == nums[i]){
+                count++;
+                arr[j] = true;
+
             }
+
         }
 
-        return res;
+
+         if(count > freq){
+                res.add(nums[i]);
+            
+        }
+
+
+       }
+
+       
+
+       return res;
     }
 }
